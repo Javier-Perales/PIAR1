@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="30" viewBox="0 0 60 30">
+  <title>Coche sprite cenital</title>
+  <desc>Sprite de coche visto desde arriba, estilo sencillo para juego tipo Frogger, fondo transparente.</desc>
+
+  <!-- ruedas -->
+  <rect x="8"  y="1"  width="11" height="6" rx="3" fill="#222"/>
+  <rect x="41" y="1"  width="11" height="6" rx="3" fill="#222"/>
+  <rect x="8"  y="23" width="11" height="6" rx="3" fill="#222"/>
+  <rect x="41" y="23" width="11" height="6" rx="3" fill="#222"/>
+
+  <!-- carrocería -->
+  <rect x="4" y="6" width="52" height="18" rx="7" fill="#ff1d1d" stroke="#4a0000" stroke-width="1.4"/>
+
+  <!-- faros / luces -->
+  <rect x="4.5"  y="10" width="3.5" height="4.5" rx="1.5" fill="#ffe600"/>
+  <rect x="52"   y="10" width="3.5" height="4.5" rx="1.5" fill="#ffe600"/>
+  <rect x="4.5"  y="15.5" width="3.5" height="4.5" rx="1.5" fill="#ffe600"/>
+  <rect x="52"   y="15.5" width="3.5" height="4.5" rx="1.5" fill="#ffe600"/>
+
+  <!-- ventanas -->
+  <rect x="24" y="10" width="12" height="10" rx="2" fill="#86d5ff"/>
+  <path d="M18 10 C15.5 10, 13.5 12.5, 13.5 15 C13.5 17.5, 15.5 20, 18 20 L22 20 L22 10 Z" fill="#86d5ff"/>
+  <path d="M42 10 C44.5 10, 46.5 12.5, 46.5 15 C46.5 17.5, 44.5 20, 42 20 L38 20 L38 10 Z" fill="#86d5ff"/>
+
+  <!-- detalle central -->
+  <rect x="24" y="10" width="12" height="10" rx="2" fill="none" stroke="#5cbcf0" stroke-width="0.8"/>
+</svg>

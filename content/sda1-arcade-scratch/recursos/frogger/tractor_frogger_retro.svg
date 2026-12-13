@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" shape-rendering="crispEdges">
+  <title>Tractor arcade, vista cenital, hacia la derecha</title>
+  <!-- Orugas, simétricas respecto al eje horizontal -->
+  <path fill="#151820" d="M2 0H19V2H22V8H19V10H2V8H0V2H2Z M2 20H19V22H22V28H19V30H2V28H0V22H2Z"/>
+  <path fill="#777e89" d="M3 2H6V8H3Z M9 2H12V8H9Z M15 2H18V8H15Z M3 22H6V28H3Z M9 22H12V28H9Z M15 22H18V28H15Z"/>
+  <!-- Chasis y capó -->
+  <path fill="#7e4c00" d="M2 8H23V10H26V20H23V22H2Z"/>
+  <path fill="#ffce26" d="M3 9H22V11H24V19H22V21H3Z"/>
+  <rect x="5" y="10" width="9" height="10" fill="#b76c00"/>
+  <rect x="6" y="11" width="7" height="8" fill="#72dded"/>
+  <rect x="6" y="11" width="2" height="8" fill="#286081"/>
+  <rect x="15" y="12" width="7" height="6" fill="#ffe875"/>
+  <path fill="#744a00" d="M17 13H18V17H17Z M20 13H21V17H20Z"/>
+  <!-- Brazos y pala delantera -->
+  <path fill="#b76c00" d="M21 5H26V8H21Z M21 22H26V25H21Z"/>
+  <path fill="#7e4c00" d="M25 2H30V28H25V25H23V5H25Z"/>
+  <rect x="26" y="3" width="4" height="24" fill="#ffb916"/>
+  <rect x="28" y="4" width="2" height="22" fill="#fff079"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="30" viewBox="0 0 90 30" shape-rendering="crispEdges">
+  <title>Autobús arcade, vista cenital, hacia la derecha</title>
+  <!-- Ruedas -->
+  <path fill="#111722" d="M10 0H23V5H10Z M67 0H80V5H67Z M10 25H23V30H10Z M67 25H80V30H67Z"/>
+  <path fill="#656e83" d="M13 1H20V3H13Z M70 1H77V3H70Z M13 27H20V29H13Z M70 27H77V29H70Z"/>
+  <!-- Silueta escalonada -->
+  <path fill="#292047" d="M3 2H82V4H87V7H90V23H87V26H82V28H3V25H0V5H3Z"/>
+  <path fill="#d9eff5" d="M4 4H81V6H86V9H88V21H86V24H81V26H4V23H2V7H4Z"/>
+  <!-- Laterales de color arcade -->
+  <path fill="#ca376b" d="M5 5H78V7H83V9H5Z M5 21H83V23H78V25H5Z"/>
+  <!-- Ventanas laterales -->
+  <path fill="#315d9a" d="M10 6H18V10H10Z M21 6H29V10H21Z M32 6H40V10H32Z M43 6H51V10H43Z M54 6H62V10H54Z M65 6H73V10H65Z M10 20H18V24H10Z M21 20H29V24H21Z M32 20H40V24H32Z M43 20H51V24H43Z M54 20H62V24H54Z M65 20H73V24H65Z"/>
+  <!-- Techo y claraboya -->
+  <rect x="10" y="11" width="61" height="8" fill="#f5faf7"/>
+  <path fill="#9cbed4" d="M36 13H48V17H36Z M53 13H59V17H53Z"/>
+  <!-- Parabrisas delantero y luna trasera -->
+  <path fill="#263e72" d="M75 8H81V10H84V20H81V22H75Z M4 10H8V20H4Z"/>
+  <path fill="#70d5f4" d="M77 10H81V12H83V18H81V20H77Z M5 12H7V18H5Z"/>
+  <!-- Luces: delanteras amarillas, traseras rojas -->
+  <path fill="#ffec7a" d="M86 7H88V11H86Z M86 19H88V23H86Z"/>
+  <path fill="#ff4650" d="M2 6H4V9H2Z M2 21H4V24H2Z"/>
+</svg>
