@@ -20,6 +20,10 @@ otra: ñlsfklsdkf
 * **Reto 1.3:** [[sda1-arcade-scratch/R1.3 Enemigos, Patrullas y Algoritmos Clon|Enemigos, Patrullas y Clones]]
 * **Reto 1.4:** [[sda1-arcade-scratch/R1.4 Documento de Juego|Documento de Juego]]
 * **Reto 1.5:** [[sda1-arcade-scratch/R1.5a Director de Juego. Mensajes|Director de Juego. Mensajes]]
+	* [[sda1-arcade-scratch/R1.5b Tetris|R1.5b Tetris]]
+	* [[sda1-arcade-scratch/R1.5c Pac-Man|R1.5c Pac-Man]]
+	* [[sda1-arcade-scratch/R1.5d Space Invaders|R1.5d Space Invaders]]
+	* [[sda1-arcade-scratch/R1.5e Frogger|R1.5e Frogger]]
 * **Reto 1.6:** Gran Gala Arcade y torneo de evaluación inter-grupos.
 
 ### 🤖 Misión 2: Guardianes Digitales — Inteligencia Artificial Ética
